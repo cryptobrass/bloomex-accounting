@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Phone, Mail, MapPin, TrendingUp, Shield, PieChart, Briefcase, Calculator, Users, QrCode } from "lucide-react";
+import { Phone, Mail, MapPin, TrendingUp, Shield, PieChart, Briefcase, Calculator, Users } from "lucide-react";
 import hero from "@/assets/hero.jpg";
 import about from "@/assets/about.jpg";
 import city from "@/assets/city.jpg";
@@ -32,34 +32,10 @@ const services = [
   { icon: Users, t: "Payroll Services", d: "Accurate, compliant payroll so your team is paid right." },
 ];
 const gallery = [hero, about, city, team, about, hero];
-const socials = ["Facebook", "Twitter", "LinkedIn", "Instagram"];
 
 function Index() {
   return (
     <div className="bg-background text-foreground">
-      <div className="bg-primary text-primary-foreground text-sm">
-        <div className="mx-auto max-w-6xl px-4 py-2 flex flex-wrap gap-4 justify-between">
-          <div className="flex gap-5 flex-wrap">
-            <span className="flex items-center gap-1"><Phone size={14} />{PHONE}</span>
-            <span className="flex items-center gap-1"><Mail size={14} />{EMAIL}</span>
-            <span className="flex items-center gap-1"><MapPin size={14} />{ADDRESS}</span>
-          </div>
-          <div className="flex gap-3">{socials.map((s) => <a key={s} href="#" className="hover:text-accent">{s}</a>)}</div>
-        </div>
-      </div>
-
-      <header className="sticky top-0 z-20 bg-background/95 backdrop-blur border-b">
-        <div className="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
-          <a href="#" className="text-2xl font-bold text-primary">Bloom<span className="text-accent">ex</span></a>
-          <nav className="hidden md:flex gap-6 text-sm font-medium">
-            {["Home", "About", "Services", "Projects", "Team", "Contact"].map((n) => (
-              <a key={n} href={`#${n.toLowerCase()}`} className="hover:text-primary">{n}</a>
-            ))}
-          </nav>
-          <a href="#contact" className="rounded bg-accent px-4 py-2 text-sm font-semibold text-accent-foreground">Get a Quote</a>
-        </div>
-      </header>
-
       <section id="home" className="relative h-[80vh] min-h-[500px]">
         <img src={hero} alt="Bloomex advisors meeting" width={1920} height={1088} className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-primary/70" />
@@ -162,17 +138,6 @@ function Index() {
         </form>
       </section>
 
-      <footer className="bg-primary text-primary-foreground">
-        <div className="mx-auto max-w-6xl px-4 py-14 grid md:grid-cols-3 gap-10">
-          <div><div className="text-2xl font-bold">Bloom<span className="text-accent">ex</span></div><p className="mt-3 opacity-80">Finance, consulting and accounting for ambitious businesses.</p></div>
-          <div className="space-y-2"><h4 className="font-semibold text-accent">Contact</h4><p>{PHONE}</p><p>{EMAIL}</p><p>{ADDRESS}</p></div>
-          <div><h4 className="font-semibold text-accent">Follow Us</h4>
-            <div className="mt-2 flex gap-3 flex-wrap">{socials.map((s) => <a key={s} href="#" className="hover:text-accent">{s}</a>)}</div>
-            <a href="#" className="mt-4 inline-flex items-center gap-2 rounded border border-primary-foreground/40 p-3"><QrCode size={48} /><span className="text-sm">Scan to connect</span></a>
-          </div>
-        </div>
-        <div className="border-t border-primary-foreground/20 py-4 text-center text-sm opacity-70">© 2026 Bloomex. All rights reserved.</div>
-      </footer>
     </div>
   );
 }

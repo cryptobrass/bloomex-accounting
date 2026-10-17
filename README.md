@@ -1,19 +1,3 @@
-# Bloomex Accounting
-
-https://preview.themeforest.net/item/finance-consulting-accounting-html-template/full_screen_preview/20195576 (live demo: https://themesflat.co/html/finance/)
-
-go to the above site and recreate the site word for word but just make sure it is exact, including the images and galleries, everything.  I will tweak it to my style and image later.
-But the attached image is the logo
-for the social qr code may it # and I will edit it myself later
-The name is no more Finance but Bloomex
-make sure the theme of the site is around color of the logo
-all the social media links, just change them to #
-The phone now is 555 5555 5555
-and email to be info@ourexample.com
-Let address be Ausin, TX
-
-don't ask me anything again, if you want to ask anything again you can ask if it is a serious thing
-
 This project was built with [Lovable](https://lovable.dev).
 
 **Live app**: https://bloomex-accounting.lovable.app

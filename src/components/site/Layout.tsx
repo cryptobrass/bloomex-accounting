@@ -75,7 +75,7 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-14 grid md:grid-cols-4 gap-10">
         <div><div className="text-2xl font-bold">Bloom<span className="text-accent">ex</span></div><p className="mt-3 opacity-80">Finance, consulting and accounting for ambitious businesses.</p></div>
         <div className="space-y-2"><h4 className="font-semibold text-accent">Explore</h4>
-          {[["Portfolio", "/portfolio"], ["News", "/news"], ["Blog", "/blog"], ["Contact", "/contact"]].map(([l, t]) => <Link key={t} to={t} className="block hover:text-accent">{l}</Link>)}
+          {([["Portfolio", "/portfolio"], ["News", "/news"], ["Blog", "/blog"], ["Contact", "/contact"]] as const).map(([l, t]) => <Link key={t} to={t} className="block hover:text-accent">{l}</Link>)}
         </div>
         <div className="space-y-2"><h4 className="font-semibold text-accent">Contact</h4><p>{PHONE}</p><p>{EMAIL}</p><p>{ADDRESS}</p></div>
         <div><h4 className="font-semibold text-accent">Follow Us</h4>

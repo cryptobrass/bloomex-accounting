@@ -8,11 +8,15 @@ import team from "@/assets/team.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Bloomex — Finance, Consulting & Accounting" },
-      { name: "description", content: "Bloomex helps businesses in Austin, TX grow with financial planning, consulting and accounting." },
-      { property: "og:title", content: "Bloomex — Finance, Consulting & Accounting" },
+      { title: "Bloomex Accounting — Finance, Consulting & Accounting" },
+      { name: "description", content: "Bloomex Accounting helps businesses in Austin, TX grow with financial planning, consulting and accounting." },
+      { name: "author", content: "UncleT Media" },
+      { name: "creator", content: "UncleT Media" },
+      { name: "publisher", content: "UncleT Media" },
+      { property: "og:title", content: "Bloomex Accounting — Finance, Consulting & Accounting" },
       { property: "og:description", content: "Financial planning, consulting and accounting for growing businesses." },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Bloomex Accounting" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),

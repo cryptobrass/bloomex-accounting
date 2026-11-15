@@ -11,7 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
+import { reportRuntimeError } from "../lib/error-reporting";
 import { SiteHeader, SiteFooter } from "@/components/site/Layout";
 
 function NotFoundComponent() {
@@ -40,7 +40,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
+    reportRuntimeError(error, { boundary: "tanstack_root_error_component" });
   }, [error]);
 
   return (
@@ -79,17 +79,25 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Bloomex" },
-      { name: "description", content: "Bloomex finance, consulting and accounting." },
+      { title: "Bloomex Accounting" },
+      { name: "description", content: "Bloomex Accounting offers finance, consulting and accounting solutions for growing businesses." },
+      { name: "author", content: "UncleT Media" },
+      { name: "creator", content: "UncleT Media" },
+      { name: "publisher", content: "UncleT Media" },
       { property: "og:type", content: "website" },
+      { property: "og:title", content: "Bloomex Accounting" },
+      { property: "og:description", content: "Bloomex Accounting offers finance, consulting and accounting solutions for growing businesses." },
+      { property: "og:site_name", content: "Bloomex Accounting" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Bloomex Accounting" },
+      { name: "twitter:description", content: "Bloomex Accounting offers finance, consulting and accounting solutions for growing businesses." },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
     ],
   }),
   shellComponent: RootShell,
@@ -119,7 +127,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <SiteHeader />
-      <main><Outlet /></main>
+      <main className="site-content"><Outlet /></main>
       <SiteFooter />
     </QueryClientProvider>
   );

@@ -142,3 +142,99 @@
     color: var(--color-foreground);
   }
 }
+
+@keyframes revealUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 52px, 0) scale(0.985);
+    filter: blur(7px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@layer utilities {
+  .site-content {
+    overflow: hidden;
+  }
+
+  .site-content > * {
+    opacity: 0;
+    transform: translate3d(0, 52px, 0);
+    animation: revealUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: var(--reveal-delay, 0ms);
+  }
+
+  .site-content > section:nth-of-type(2n) {
+    --reveal-delay: 90ms;
+  }
+
+  .site-content > section:nth-of-type(3n) {
+    --reveal-delay: 160ms;
+  }
+
+  .site-content section,
+  .site-content article,
+  .site-content h1,
+  .site-content h2,
+  .site-content h3,
+  .site-content h4,
+  .site-content p,
+  .site-content li,
+  .site-content img,
+  .site-content a,
+  .site-content button,
+  .site-content form,
+  .site-content input,
+  .site-content textarea,
+  .site-content .rounded,
+  .site-content .rounded-lg,
+  .site-content .card,
+  .site-content [class*="grid"] > * {
+    opacity: 0;
+    transform: translate3d(0, 52px, 0);
+    animation: revealUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  .site-content [class*="grid"] > *:nth-child(2n) {
+    animation-delay: 120ms;
+  }
+
+  .site-content [class*="grid"] > *:nth-child(3n) {
+    animation-delay: 180ms;
+  }
+
+  .site-content section > *:nth-child(2n) {
+    animation-delay: 110ms;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-content > *,
+  .site-content section,
+  .site-content article,
+  .site-content h1,
+  .site-content h2,
+  .site-content h3,
+  .site-content h4,
+  .site-content p,
+  .site-content li,
+  .site-content img,
+  .site-content a,
+  .site-content button,
+  .site-content form,
+  .site-content input,
+  .site-content textarea,
+  .site-content .rounded,
+  .site-content .rounded-lg,
+  .site-content .card,
+  .site-content [class*="grid"] > * {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}

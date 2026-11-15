@@ -1,22 +1,43 @@
-This project was built with [Lovable](https://lovable.dev).
+# WELCOME TO YOUR WEBSITE TEMPLATE!
 
-**Live app**: https://bloomex-accounting.lovable.app
+Thank you for downloading this template from **Uncle T Media**.
 
-## Build with Lovable
+Your website template is ready for customization!
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/4de5a326-4d88-438e-97f8-dcf36221c303).
+## WHAT NEXT?
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+To get your website running:
 
-## Development
+1. Extract the ZIP file.
+2. Open the extracted project folder in Visual Studio Code.
+3. Open the terminal inside VS Code.
+4. Run `npm install`.
+5. Run `npm run dev`.
+6. Open the local address displayed in your terminal to view your website.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+For additional setup instructions, open the README.md file included in this folder.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+## NEED HELP CUSTOMIZING YOUR WEBSITE?
+
+Don't want to deal with the technical work?
+
+**LET UNCLE T MEDIA DO IT FOR YOU!**
+
+We can help you:
+- Replace the demo content with your business information.
+- Add your logo, images and branding.
+- Change colours, fonts and website sections.
+- Add or modify pages and features.
+- Prepare your website for deployment.
+
+**You Choose. We Create. Everyone Grows.**
+
+Contact us for customization:
+
+**Website:** https://www.uncletmedia.com
+
+**Email:** info@uncletmedia.com
+
+**Telegram:** @uncletmedia747
+
+*Your website. Your identity. Professionally customized.*

@@ -73,7 +73,11 @@ export function SiteFooter() {
   return (
     <footer className="bg-primary text-primary-foreground">
       <div className="mx-auto max-w-6xl px-4 py-14 grid md:grid-cols-4 gap-10">
-        <div><div className="text-2xl font-bold">Bloom<span className="text-accent">ex</span></div><p className="mt-3 opacity-80">Finance, consulting and accounting for ambitious businesses.</p></div>
+        <div>
+          <div className="text-2xl font-bold">Bloom<span className="text-accent">ex</span></div>
+          <p className="mt-3 opacity-80">Finance, consulting and accounting for ambitious businesses.</p>
+          <p className="mt-4 text-xs uppercase tracking-[0.2em] text-accent/90">Designed by UncleT Media</p>
+        </div>
         <div className="space-y-2"><h4 className="font-semibold text-accent">Explore</h4>
           {([["Portfolio", "/portfolio"], ["News", "/news"], ["Blog", "/blog"], ["Contact", "/contact"]] as const).map(([l, t]) => <Link key={t} to={t} className="block hover:text-accent">{l}</Link>)}
         </div>
@@ -83,7 +87,9 @@ export function SiteFooter() {
           <a href="#" className="mt-4 inline-flex items-center gap-2 rounded border border-primary-foreground/40 p-3"><QrCode size={48} /><span className="text-sm">Scan to connect</span></a>
         </div>
       </div>
-      <div className="border-t border-primary-foreground/20 py-4 text-center text-sm opacity-70">© 2026 Bloomex. All rights reserved.</div>
+      <div className="border-t border-primary-foreground/20 py-4 text-center text-sm opacity-70">
+        © 2026 Bloomex Accounting. All rights reserved. <span className="text-accent">Website by UncleT Media</span>
+      </div>
     </footer>
   );
 }
